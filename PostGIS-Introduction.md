@@ -4,7 +4,7 @@ Our central database is already set up with PostGIS.  If you're creating a separ
 CREATE dbname;
 CREATE EXTENSION postgis;
 ```
-or to give an existing database PostGis capabilities, with the database open just type CREATE EXTENSION postis;
+or to give an existing database PostGIS capabilities, with the database open just type CREATE EXTENSION postgis;
 
 To add point geometry information to a table, based on latitude and longitude data in the table:
 ```
