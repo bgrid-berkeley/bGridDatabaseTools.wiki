@@ -1,6 +1,6 @@
-[OASIS API] Raw data source
-[LMP Nodes Map] Quick overview of LMP locations, with data.
-[PyISO] Scraping tool
+* [OASIS API] Raw data source
+* [LMP Nodes Map] Quick overview of LMP locations, with data.
+* [PyISO] Scraping tool
 
 
 [OASIS API]: http://oasis.caiso.com
