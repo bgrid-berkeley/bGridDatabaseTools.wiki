@@ -32,6 +32,14 @@ Data access within Postgres -
  - Schemas in Postgres work like databases in MySQL
  - GIS components from across schemas can get messy
  - Use Schemas to manage data
+ - The command for using a schema is SET SEARCH PATH TO [SCHEMA(s)]
+ - When creating a table need to specify a schema, otherwise it will be in the first schema in their search path, 
+ - Best practice is to set the search path for each user so that if the user makes a mistake, the table will end up in the most likely correct schema. 
+
+
+iPython
+ - 
 
 Set up automated email alerts from servers - 
 set up for system to check 
+
