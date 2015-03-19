@@ -1,6 +1,9 @@
 ### This is a simple 2-step process
 1. Set up an ssh tunnel to switch-db1 (one command in terminal)
 2. Open up rstudio in your browser window. 
+3. Update a handy list of packages you've installed below. 
+
+You need an account on db1 to do this. Let MT know if you need one. 
 
 ## Set up the ssh tunnel
 This is a simple command to make a port on your computer communicate with a port on a remote server. 
@@ -17,3 +20,13 @@ Source: http://www.revsys.com/writings/quicktips/ssh-tunnel.html
 ## Load rstudio in any browser. 
 Now we can access rstudio on the remote machine in any browser. 
 Just use the web-address `localhost/8789`
+
+You will need your username and password for db1 to log into Rstudio server 
+
+## UPDATE THE INSTALLED PACKAGES
+
+Please update the following list of packages you've installed. Not 
+```r
+install.packages('plyr')
+install.packages('ggplot2')
+```
