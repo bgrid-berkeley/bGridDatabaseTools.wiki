@@ -1,22 +1,20 @@
 Notes based on talk by Josiah 
 
-Best practice - keep a running document of all the things installed and commands which are used, to enable to 
+## Security!
+For unsecured users, make sure that everyone keeps keys secure and works to just 
 
-alias - allows you to store a long command with a lot of 
+## Handy tools
+alias   - allows you to store a long command with a lot of 
+crontab - show cron tasks (tasks which are run 
+rsync   - synchronizes folders intelligently; note that trailing backslash after source folder will change its behavior- spend some time setting up a sample and trying it out.
+screen  - like a remote desktop for the command line
 
-df - list of volumes and space
-
+## Watch your and other's CPU and Disk usage. 
+df  - list of volumes and space
 top - show active processes and amount of CPU and memory usage
 
-crontab - show cron tasks (tasks which are run 
 
-rsync - synchronizes folders intelligently; note that trailing backslash after source folder will change its behavior- spend some time setting up a sample and trying it out.
-
-screen - like a remote desktop for the command line
-
-Privileges - keep just one root user
-
-For unsecured users, make sure that everyone keeps keys secure and works to just 
+## Notes on cluster computing for BIG jobs
 
 Has not to date been enough of a demand to have a job management system to 
 
@@ -37,9 +35,7 @@ Data access within Postgres -
  - Best practice is to set the search path for each user so that if the user makes a mistake, the table will end up in the most likely correct schema. 
 
 
-iPython
- - 
-
+iPython -
 Set up automated email alerts from servers - 
 set up for system to check 
 
