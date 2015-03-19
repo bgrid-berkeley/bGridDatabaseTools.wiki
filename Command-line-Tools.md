@@ -1,7 +1,10 @@
 Notes based on talk by Josiah 
 
 ## Security!
-For unsecured users, make sure that everyone keeps keys secure and works to just 
+For unsecured users.
+Will make a checklist for 
+1. Making sure that only the user has access to important files. 
+2. Storing passwords in environment variables and using them in bash/python/R
 
 ## Handy tools
 alias   - allows you to store a long command with a lot of 
