@@ -30,7 +30,7 @@ The search path is a list of schemas that you use, in order of importance. This 
 When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go first. 
 
 For example, first you can check the existing search path
-```psql
+```sql
 bgrid=# SHOW search_path;
    search_path    
 ------------------
@@ -38,9 +38,17 @@ bgrid=# SHOW search_path;
 (1 row)
 ```
 
-
+Then update it to include your new schema
+```sql
 bgrid=# SET search_path TO gis_data,public,topology;
 SET
+```
 
-
+Then check again
+```sql
+bgrid=# SHOW search_path;
+        search_path         
+----------------------------
+ gis_data, public, topology
+(1 row)
 ```
