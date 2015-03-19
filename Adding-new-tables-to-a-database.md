@@ -27,14 +27,20 @@ The search path is a list of schemas that you use, in order of importance. This 
 * If you ever forget to include the schema name when referencing a table, it psql will choose the first matching table in the search path.
 * Many simple tools will only return values for schemas in your search path (i.e. \dt will only list tables for schemas in your search path). 
 
-When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go first. The following commands will show you your existing search path or update it. 
+When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go first. 
+
+For example, first you can check the existing search path
 ```psql
 bgrid=# SHOW search_path;
    search_path    
 ------------------
  public, topology
 (1 row)
+```
+
 
 bgrid=# SET search_path TO gis_data,public,topology;
 SET
+
+
 ```
