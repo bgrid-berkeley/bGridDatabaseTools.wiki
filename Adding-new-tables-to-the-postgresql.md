@@ -1,4 +1,4 @@
-## Creating Schemas
+## Schemas
 Schemas can be considered "subdatabases" in which tables can be assigned. They are useful for (1) keeping the database tidy in that we can tell how dtaabases are grouped by looking at their schema, and (2) controlling access to databases that may fall under non-disclosure agreements etc. 
 
 If starting a new project, please first create a schema in the bgrid database using the following command, then set the authorization to "bGrid" so that other members of the group can access it.  If you're planning on uploading sensitive data you will need to create a separate group for authorization. Authorizations can be changed after creation.
