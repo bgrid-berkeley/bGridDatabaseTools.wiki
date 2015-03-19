@@ -31,7 +31,9 @@ When you add a new schema you should add it to your search path. If it is going 
 
 For example, first you can check the existing search path
 ```sql
-bgrid=# SHOW search_path;
+SHOW search_path;
+```
+```
    search_path    
 ------------------
  public, topology
@@ -40,13 +42,15 @@ bgrid=# SHOW search_path;
 
 Then update it to include your new schema
 ```sql
-bgrid=# SET search_path TO gis_data,public,topology;
+SET search_path TO gis_data,public,topology;
+```
+```
 SET
 ```
 
 Then check again
 ```sql
-bgrid=# SHOW search_path;
+SHOW search_path;
         search_path         
 ----------------------------
  gis_data, public, topology
