@@ -14,14 +14,26 @@ This is very simple, you just have to reference your table as ``schemaname.table
 I.e., if you are uploading a table of California Zip Code Tabulation Area Polygons (ca_zcta_poly) to the schema containing GIS data (gis_data). You would reference the table as ``gis_data.ca_zcta_poly``.
 
 
+### Referencing tables in a schema
+This is very simple, you just have to reference your table as ``schemaname.tablename``.
+
+I.e., if you are uploading a table of California Zip Code Tabulation Area Polygons (ca_zcta_poly) to the schema containing GIS data (gis_data). You would reference the table as ``gis_data.ca_zcta_poly``.
+
+
 ### Updating the "search_path" 
 The search path is a list of schemas that you use, in order of importance. This list is important for a few reasons
 
-* If you ever forget to incluse the scehma name when creating a table is will be places in the first schema on your search path.
-* If you ever forget to incluse the scehma name when referencing a table, it psql will choose the first matching table in the search path.
+* If you ever forget to include the schema name when creating a table is will be places in the first schema on your search path.
+* If you ever forget to include the schema name when referencing a table, it psql will choose the first matching table in the search path.
 * Many simple tools will only return values for schemas in your search path (i.e. \dt will only list tables for schemas in your search path). 
 
-When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go frist. I.e.,
+When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go first. The following commands will show you your existing search path or update it. 
 ```psql
-SET search_path TO primary_schema,secondary_schema,public_schema,...
+bgrid=# SHOW search_path;
+   search_path    
+------------------
+ public, topology
+(1 row)
+bgrid=# SET search_path TO gis_data,public,topology;
+SET
 ```
