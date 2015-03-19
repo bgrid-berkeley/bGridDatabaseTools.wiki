@@ -34,6 +34,7 @@ bgrid=# SHOW search_path;
 ------------------
  public, topology
 (1 row)
+
 bgrid=# SET search_path TO gis_data,public,topology;
 SET
 ```
