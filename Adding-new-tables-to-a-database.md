@@ -63,3 +63,8 @@ SHOW search_path;
  gis_data, public, topology
 (1 row)
 ```
+
+## Creating and populating a table
+This can be done easily in pgAdminIII, or from the command line. 
+See this handy article:
+http://web.archive.org/web/20101030205652/http://ensode.net/postgresql_csv_import.html
