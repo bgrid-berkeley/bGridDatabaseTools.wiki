@@ -1,3 +1,10 @@
+# Outline for uploading new tables
+1. Decide on a schema (subdatabase) in which to upload your data.
+2. If you need to, create this new schema and add it to your search path.
+3. Create the table, defining all columns and data that will go into these columns. 
+4. Load data into the table
+
+
 ## Schemas
 Schemas can be considered "subdatabases" in which tables can be assigned. They are useful for (1) keeping the database tidy in that we can tell how dtaabases are grouped by looking at their schema, and (2) controlling access to databases that may fall under non-disclosure agreements etc. 
 
