@@ -8,4 +8,13 @@
       - ~/.ssh/authorized_keys
       - ~/.bashrc
 
-## How to check the read/write privileges of a file 
+## How to check/change the read/write privileges of a file 
+- 'ls -l path/to/file' lists all privileges of a file 
+- 'chmod 600 path/to/file' changes privileges of a file to be readable/writable only by you 
+- 'chmod 700 path/to/file' makes a file/directory read/write/executable only by you. 
+
+Example output of 'ls -l' 
+```bash
+michaelangelo@EMAC3U:~$ ls -l ~/.ssh/authorized_keys 
+-rw-r--r-- 1 root root 856 Feb 16 12:15 /home/michaelangelo/.ssh/authorized_keys
+```
