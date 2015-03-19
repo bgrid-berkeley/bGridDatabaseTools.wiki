@@ -8,9 +8,9 @@ or to give an existing database PostGIS capabilities, with the database open jus
 
 To add point geometry information to a table, based on latitude and longitude data in the table:
 ```
-ALTER TABLE mytable ADD COLUMN the_geom geometry;
-UPDATE mytable SET the_geom = ST_MakePoint(CAST(longitude as double precision), CAST(latitude as double precision)); 
-ALTER TABLE mytable ALTER COLUMN the_geom SET NOT NULL;
+ALTER TABLE myschema.mytable ADD COLUMN the_geom geometry;
+UPDATE myschema.mytable SET the_geom = ST_MakePoint(CAST(longitude as double precision), CAST(latitude as double precision)); 
+ALTER TABLE myschema.mytable ALTER COLUMN the_geom SET NOT NULL;
 ```
 To import shapefiles: use shp2pgsql or ogr2ogr
 
