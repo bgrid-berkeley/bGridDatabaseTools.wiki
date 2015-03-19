@@ -16,9 +16,10 @@ I.e., if you are uploading a table of California Zip Code Tabulation Area Polygo
 
 ### Updating the "search_path" 
 The search path is a list of schemas that you use, in order of importance. This list is important for a few reasons
-1. If you ever forget to incluse the scehma name when creating a table is will be places in the first schema on your search path.
-2. If you ever forget to incluse the scehma name when referencing a table, it psql will choose the first matching table in the search path.
-3. Many simple tools will only return values for schemas in your search path (i.e. \dt will only list tables for schemas in your search path). 
+
+* If you ever forget to incluse the scehma name when creating a table is will be places in the first schema on your search path.
+* If you ever forget to incluse the scehma name when referencing a table, it psql will choose the first matching table in the search path.
+* Many simple tools will only return values for schemas in your search path (i.e. \dt will only list tables for schemas in your search path). 
 
 When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go frist. I.e.,
 ```psql
