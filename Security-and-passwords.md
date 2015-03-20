@@ -29,4 +29,8 @@ michaelangelo@EMAC3U:~$ ls -l ~/.ssh/authorized_keys
 -rw------- 1 michaelangelo root 856 Feb 16 12:15 /home/michaelangelo/.ssh/authorized_keys
 ```
 
-A handy tutorial for more information. 
+A handy tutorial for more information is here: http://www.perlfect.com/articles/chmod.shtml
+
+## Storing passwords
+Often, our programs need passwords to access data or servers (i.e. your PostgreSQL password). Writing these into the program text itself is poor form, it could accidentally get uploaded to github, be broadcast on a website, or otherwise be more easily accessed by a hacker. 
+
