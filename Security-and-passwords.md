@@ -3,12 +3,12 @@
       - ~/.ssh
       - ~/.ssh/id_rsa   
       - ~/.bachrc (if it exists)
-2. Make sure that files in your directory on the remote machine are read/write only by you 
+2. Make sure that files in your directory on the remote machine are read and write only by you 
       - ~/.ssh
       - ~/.ssh/authorized_keys
       - ~/.bashrc
 
-## How to check/change the read/write privileges of a file 
+## How to check and change the read/write privileges of a file 
 - `ls -l path/to/file` lists all privileges of a file 
 - `chmod 600 path/to/file` changes privileges of a file to be readable/writable only by you 
 - `chmod 700 path/to/file` makes a file/directory read/write/executable only by you. 
