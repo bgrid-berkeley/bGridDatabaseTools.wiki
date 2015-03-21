@@ -6,7 +6,11 @@ To create a backup file run the bash command `pg_dump`, shown below.  The backup
 pg_dump dbname > outfile.psql
 ```
 
-
+To restore the database call PostgreSQL to run the backup file into the database from the bash command line: 
+```bash 
+psql dbname < infile
+```
+You may need to adjust the above command to include appropriate hosts or users. 
 
 A handy tutorial is provided here: http://www.postgresql.org/docs/8.1/static/backup.html
 More detail is included here: http://www.postgresql.org/docs/9.1/static/app-pgdump.html
