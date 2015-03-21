@@ -19,7 +19,7 @@ Source: http://www.revsys.com/writings/quicktips/ssh-tunnel.html
 
 ## Load rstudio in any browser. 
 Now we can access rstudio on the remote machine in any browser. 
-Just use the web-address `localhost/8789`
+Just use the web-address `localhost:8789`
 
 You will need your username and password for db1 to log into Rstudio server 
 
