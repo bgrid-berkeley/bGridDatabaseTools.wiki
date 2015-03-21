@@ -21,3 +21,5 @@ A handy tutorial is provided here: http://www.postgresql.org/docs/8.1/static/bac
 More detail is included here: http://www.postgresql.org/docs/9.1/static/app-pgdump.html
 
 ## Automated backups of bgrid
+I will set up automated backups using the pgAgent addon to pgAdminIII. For now I will back up bgrid to a personal server. We will need to write a more sophisticated script (python?) to check and make sure that backups are complete and to delete old, unneeded backups. Hopefully Javier has some ideas for this. 
+http://www.pgadmin.org/download/pgagent.php
