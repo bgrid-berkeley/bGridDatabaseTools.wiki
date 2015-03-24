@@ -31,7 +31,7 @@ install.packages('plyr')
 install.packages('ggplot2')
 ```
 
-## Install packages for for forecastio use
+## Install package for forecastio use
 
 To use the forecastio scraper, you will need to set your user's R settings to have dependent packages.  Run the following code
 
