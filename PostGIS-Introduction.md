@@ -33,7 +33,7 @@ To check the SRID of the shpfile, you can easily use the following python script
 ```
 from osgeo import ogr
 driver = ogr.GetDriverByName('ESRI Shapefile')
-shape = driver.Open('/home/emre/Work/evWork/DataDump/DataDump/shpfiles/tl_2014_us_zcta510.shp')
+shape = driver.Open('path/to/my/shapefile.shp')
 layer= shape.GetLayer()
 sr = layer.GetSpatialRef()
 
