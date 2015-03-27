@@ -41,7 +41,6 @@ sr = layer.GetSpatialRef()
 res = sr.AutoIdentifyEPSG()
 if res == 0: # success
     print('SRID=' + sr.GetAuthorityCode(None))
-    # SRID=4269
 else:
     print('Could not determine SRID')
 ```
