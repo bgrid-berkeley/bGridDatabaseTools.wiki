@@ -22,3 +22,27 @@ To import shapefiles: use shp2pgsql or ogr2ogr
 
 [Great PostGIS Cheatsheet]: http://www.postgis.us/downloads/postgis21_cheatsheet.pdf
 [Importing Shapefiles with shp2pgsql]: http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/shp2pgsql.html#dataadmin-pggettingstarted-shp2pgsql
+
+To automatically create and upload a shapefile to the database here is the one-liner that can be used:
+```
+shp2pgsql -s SRID tl_2014_us_zcta510.shp census_tracts | psql --username USERNAME --dbname DBNAME
+```
+Here is a good man page on the [shp2pgsql]: http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg
+
+To check the SRID of the shpfile, you can easily use the following python script. Make sure to have the osgeo package.
+```
+from osgeo import ogr
+driver = ogr.GetDriverByName('ESRI Shapefile')
+shape = driver.Open('/home/emre/Work/evWork/DataDump/DataDump/shpfiles/tl_2014_us_zcta510.shp')
+layer= shape.GetLayer()
+sr = layer.GetSpatialRef()
+
+# Try to determine the EPSG/SRID code
+res = sr.AutoIdentifyEPSG()
+if res == 0: # success
+    print('SRID=' + sr.GetAuthorityCode(None))
+    # SRID=4269
+else:
+    print('Could not determine SRID')
+```
+
