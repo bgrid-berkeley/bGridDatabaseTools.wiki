@@ -13,16 +13,6 @@ UPDATE myschema.mytable SET the_geom = ST_MakePoint(CAST(longitude as double pre
 ALTER TABLE myschema.mytable ALTER COLUMN the_geom SET NOT NULL;
 ```
 To import shapefiles: use shp2pgsql or ogr2ogr
-
-# External PostGIS Resources:
-[Great PostGIS Cheatsheet]
-[Importing Shapefiles with shp2pgsql]
-
-
-
-[Great PostGIS Cheatsheet]: http://www.postgis.us/downloads/postgis21_cheatsheet.pdf
-[Importing Shapefiles with shp2pgsql]: http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/shp2pgsql.html#dataadmin-pggettingstarted-shp2pgsql
-
 To automatically create a relation and upload a shapefile to the database:
 ```
 shp2pgsql -s SRID shapefile.shp RELATION_NAME | psql --username USERNAME --dbname DBNAME
@@ -44,4 +34,14 @@ if res == 0: # success
 else:
     print('Could not determine SRID')
 ```
+# External PostGIS Resources:
+[Great PostGIS Cheatsheet]
+[Importing Shapefiles with shp2pgsql]
+
+
+
+[Great PostGIS Cheatsheet]: http://www.postgis.us/downloads/postgis21_cheatsheet.pdf
+[Importing Shapefiles with shp2pgsql]: http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/shp2pgsql.html#dataadmin-pggettingstarted-shp2pgsql
+
+
 
