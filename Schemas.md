@@ -40,12 +40,17 @@ SHOW search_path;
 (1 row)
 ```
 
-Then update it to include your new schema
+Then update the search path only for this psql session
 ```sql
 SET search_path TO gis_data,public,topology;
 ```
 ```
 SET
+```
+
+Or update the default search path for all of your sessions using 
+```sql
+ALTER USER username SET search_path = gis_data,public,topology;
 ```
 
 Then check again
