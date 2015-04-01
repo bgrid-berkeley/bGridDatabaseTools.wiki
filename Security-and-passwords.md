@@ -32,8 +32,17 @@ michaelangelo@EMAC3U:~$ ls -l ~/.ssh/authorized_keys
 A handy tutorial for more information is here: http://www.perlfect.com/articles/chmod.shtml
 
 ## Storing passwords as environment variables
-Often our programs will need passwords to access databases or other servers (i.e. your PostgreSQL password). Writing passwords directly into the program text itself is poor form, it could accidentally get uploaded to github, be broadcast on a website, or otherwise be more easily accessed by a hacker. 
+Often our programs will need passwords to access databases or other servers (e.g., your PostgreSQL password, github password). Writing passwords directly into the program text itself is poor form, it could accidentally get uploaded to github, be broadcast on a website, or otherwise be more easily accessed by a hacker. 
 
 We can be more secure (though not incredibly secure) by storing our passwords as environment variables that are only available when your username accesses the server. To do this you store passwords in your personal ``.bashrc`` file which is run everytime you login.
 
+For each password you'd like to save as an environment variable, add the following line to your .bashrc file,  below is an example for Github 
+```bash
+export GITHUB_USERNAME=your_github_username
+export GITHUB_PASSWORD=your_github_passwrd
+```
+You can edit the .bashrc file using a command line text editor like 'nano,' or you can ftp it to and from the server using an ftp client. 
+```bash
+nano ~/.bashrc
+```
  
