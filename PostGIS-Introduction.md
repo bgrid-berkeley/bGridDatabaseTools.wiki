@@ -12,6 +12,8 @@ ALTER TABLE myschema.mytable ADD COLUMN the_geom geometry;
 UPDATE myschema.mytable SET the_geom = ST_MakePoint(CAST(longitude as double precision), CAST(latitude as double precision)); 
 ALTER TABLE myschema.mytable ALTER COLUMN the_geom SET NOT NULL;
 ```
+
+# Importing Shapefiles
 To import shapefiles: use shp2pgsql or ogr2ogr
 To automatically create a relation and upload a shapefile to the database:
 ```
