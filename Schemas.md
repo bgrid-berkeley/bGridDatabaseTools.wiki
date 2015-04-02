@@ -61,3 +61,12 @@ SHOW search_path;
  gis_data, public, topology
 (1 row)
 ```
+
+## Limit access to schema to a group
+Below is an example of commands that create a group, add a user to that group, and then grant that group access to a schema. In this case the data are the smart meter data from PG&E stored in the schema pge_data. As of yet only the uploader has access to these data. 
+
+```sql
+CREATE GROUP pge_group;
+GRANT pge_group TO user;
+GRANT SELECT ON ALL TABLES IN SCHEMA pge_group TO user;
+```
