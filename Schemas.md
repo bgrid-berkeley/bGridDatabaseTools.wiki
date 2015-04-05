@@ -66,7 +66,11 @@ SHOW search_path;
 Below is an example of commands that create a group, add a user to that group, and then grant that group access to a schema. In this case the data are the smart meter data from PG&E stored in the schema pge_data. As of yet only the uploader has access to these data. 
 
 ```sql
+## Create a group that will have access to the tables
 CREATE GROUP pge_group;
+GRANT SELECT ON ALL TABLES IN SCHEMA pge_data TO GROUP pge_group;
+GRANT USAGE ON SCHEMA pge_data TO GROUP pge_group;
+
+## Add a user to the group
 GRANT pge_group TO user;
-GRANT SELECT ON ALL TABLES IN SCHEMA pge_group TO user;
 ```
