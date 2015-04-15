@@ -10,8 +10,8 @@ I will post some general code for creating tables at a later date
 See this handy article:
 http://web.archive.org/web/20101030205652/http://ensode.net/postgresql_csv_import.html
 
-## Copy SQL output to a new table
-The ```CREATE TABLE schemaname.tablename AS``` syntax will copy any output into a new table. For example, to copy the first 1000 rows of the hourly weather data into a user's personal scratch table:
+## Creating "scratch" tables
+The ```CREATE TABLE schemaname.tablename AS``` syntax will copy any output into a new table. For example, to copy the first 1000 rows of the hourly weather data into a scratch table in a user's personal schema:
 
 ```sql 
 CREATE TABLE username."hourlyDataScratch" AS 
