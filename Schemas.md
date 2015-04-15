@@ -17,11 +17,11 @@ I.e., if you are uploading a table of California Zip Code Tabulation Area Polygo
 ### Updating the "search_path" 
 The search path is a list of schemas that you use, in order of importance. This list is important for a few reasons
 
-* If you ever forget to include the schema name when creating a table is will be places in the first schema on your search path.
-* If you ever forget to include the schema name when referencing a table, it psql will choose the first matching table in the search path.
+* If you ever forget to include the schema name when creating a table it will be placed in the first schema on your search_path.
+* If you ever forget to include the schema name when referencing a table, psql will return search for the table through each schema in your search_path sequentially. I.e. you won't see the table if it's not in a schema in your search_path, and if multiple schemas in your search_path contain the tablename, the one from the earliest schema will be returned.
 * Many simple tools will only return values for schemas in your search path (i.e. \dt will only list tables for schemas in your search path). 
 
-When you add a new schema you should add it to your search path. If it is going to be your primary schema it should go first. 
+When you add a new schema you should add it to your search path. By default a schema matching your username is first, so there is no need to add it to your search_path. 
 
 For example, first you can check the existing search path
 ```sql
@@ -30,13 +30,13 @@ SHOW search_path;
 ```
    search_path    
 ------------------
- public, topology
+ "$user", public, topology
 (1 row)
 ```
 
 Then update the search path only for this psql session
 ```sql
-SET search_path TO gis_data,public,topology;
+SET search_path TO "$user", gis_data, public, topology;
 ```
 ```
 SET
@@ -44,7 +44,7 @@ SET
 
 Or update the default search path for all of your sessions using 
 ```sql
-ALTER USER username SET search_path = gis_data,public,topology;
+ALTER USER username SET search_path = "$user",gis_data,public,topology;
 ```
 
 Then check again
@@ -52,7 +52,7 @@ Then check again
 SHOW search_path;
         search_path         
 ----------------------------
- gis_data, public, topology
+ "$user", gis_data, public, topology;
 (1 row)
 ```
 
