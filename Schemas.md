@@ -14,12 +14,6 @@ This is very simple, you just have to reference your table as ``schemaname.table
 I.e., if you are uploading a table of California Zip Code Tabulation Area Polygons (ca_zcta_poly) to the schema containing GIS data (gis_data). You would reference the table as ``gis_data.ca_zcta_poly``.
 
 
-### Referencing tables in a schema
-This is very simple, you just have to reference your table as ``schemaname.tablename``.
-
-I.e., if you are uploading a table of California Zip Code Tabulation Area Polygons (ca_zcta_poly) to the schema containing GIS data (gis_data). You would reference the table as ``gis_data.ca_zcta_poly``.
-
-
 ### Updating the "search_path" 
 The search path is a list of schemas that you use, in order of importance. This list is important for a few reasons
 
