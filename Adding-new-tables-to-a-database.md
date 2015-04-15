@@ -10,7 +10,7 @@ I will post some general code for creating tables at a later date
 See this handy article:
 http://web.archive.org/web/20101030205652/http://ensode.net/postgresql_csv_import.html
 
-## Copy the results of a selection to a new table
+## Copy SQL output to a new table
 The ```CREATE TABLE schemaname.tablename AS``` syntax will copy any output into a new table. For example, to copy the first 1000 rows of the hourly weather data into a user's personal scratch table:
 
 ```sql 
@@ -18,5 +18,5 @@ CREATE TABLE username."hourlyDataScratch" AS
 SELECT * FROM weather_forecastio."hourlyData" LIMIT 1000;
 ```
 
-Creating new tables from selection may also be useful for time consuming queries on large tables that would need to be run often.  
+Creating new tables from selections/joins may also be useful for time consuming queries on large tables that would need to be run often.  
 
