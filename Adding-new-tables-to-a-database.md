@@ -16,7 +16,7 @@ This may be usefule if your selection is complicated/time-consuming and you don'
 The ``sql CREATE TABLE schemaname.tablename AS...`` syntax will copy any output into a new table. For example, to copy the first 1000 rows of the hourly weather data into a user's personal scratch table, one may run the following command,
 
 ```sql 
-CREATE TABLE username.hourlyDataScratch AS 
+CREATE TABLE username."hourlyDataScratch" AS 
 SELECT * FROM weather_forecastio."hourlyData" LIMIT 1000;
 ```
 
