@@ -1,4 +1,4 @@
-### This is a simple 2-step process
+### This is a simple 3-step process
 1. Set up an ssh tunnel to switch-db1 (one command in terminal)
 2. Open up rstudio in your browser window. 
 3. Update a handy list of packages you've installed below. 
