@@ -7,14 +7,14 @@ Will make a checklist for
 2. Storing passwords in environment variables and using them in bash/python/R
 
 ## Handy tools
-alias   - allows you to store a long command with a lot of 
-crontab - show cron tasks (tasks which are run 
-rsync   - synchronizes folders intelligently; note that trailing backslash after source folder will change its behavior- spend some time setting up a sample and trying it out.
-screen  - like a remote desktop for the command line
+ - alias   - allows you to store a long command with a lot of 
+ - crontab - show cron tasks (tasks which are run 
+ - rsync   - synchronizes folders intelligently; note that trailing backslash after source folder will change its behavior- spend some time setting up a sample and trying it out.
+ - screen  - like a remote desktop for the command line
 
 ## Watch your and other's CPU and Disk usage. 
-df  - list of volumes and space
-top - show active processes and amount of CPU and memory usage
+ - df  - list of volumes and space
+ - top - show active processes and amount of CPU and memory usage
 
 
 ## Notes on cluster computing for BIG jobs
