@@ -7,7 +7,7 @@ sudo su potgres
 psql
 ```
 
-```sql
+```psql
 CREATE ROLE [username] WITH SUPERUSER LOGIN PASSWORD 'password'
 CREATE DATABASE bgrid
 \q
