@@ -1,5 +1,5 @@
 ## Installing Postgresql 
-Followed instruction under PostgreSQL Apt Repository on http://www.postgresql.org/download/linux/ubuntu/. 
+Followed instruction under **PostgreSQL Apt Repository** on http://www.postgresql.org/download/linux/ubuntu/. 
 
 Then I created a role for myself 
 ```bash 
