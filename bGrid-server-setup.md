@@ -5,6 +5,7 @@ Then I created a role for myself
 ```bash 
 sudo su potgres
 psql
+```
 
 ```sql
 CREATE ROLE [username] WITH SUPERUSER LOGIN PASSWORD 'password'
@@ -28,8 +29,13 @@ pg_dump -U [username] -h [hostname] bgrid > bgrid_bkup.psql
 Second I dumped all of the role definitions. I then edited this file to include only those entries relevant to the bGrid database. This requires using `pg_dumpall` which accesses information for all databases. 
 
 ```bash 
-pg_dumpall -U [username] -h [hostname] --roles-only > bgrid_bkup.psql
+pg_dumpall -U [username] -h [hostname] --roles-only > bgrid_bkup_roles.psql
 ```
 
 ## Loading data into bgrid
+First, I used ftp to transfer the dump files to the new server, then I loaded the roles, then I loaded the data. 
 ```bash
+psql bgrid < bgrid_bkup_roles.psql
+psql bgrid < bgrid_bkup.psql
+
+```
