@@ -5,9 +5,11 @@ Then I created a role for myself
 ```bash 
 sudo su potgres
 psql
-CREATE ROLE [username] WITH SUPERUSER LOGIN PASSWORD 'password'
-\q
 
+```sql
+CREATE ROLE [username] WITH SUPERUSER LOGIN PASSWORD 'password'
+CREATE DATABASE bgrid
+\q
 ```
 
 ## Installing PostGIS
