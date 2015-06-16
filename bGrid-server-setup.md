@@ -37,5 +37,4 @@ First, I used ftp to transfer the dump files to the new server, then I loaded th
 ```bash
 psql bgrid < bgrid_bkup_roles.psql
 psql bgrid < bgrid_bkup.psql
-
 ```
