@@ -15,7 +15,9 @@ Tablespaces are created using the psql command `CREATE TABLESPACE`  commands cre
 Directories were created at the command line, and ownership was changed to the Ubuntu user "postgres" 
 
 ```
-CREATE TABLESPACE ts_spin OWNER postgres LOCATION '/pgdata';
+CREATE TABLESPACE ts_ssd OWNER postgres LOCATION  '/pgdata';
+CREATE TABLESPACE ts_spin OWNER postgres LOCATION '/meida/spin/pgdata';
+
 ```
 
 ## Moving tables and indexes between tablespaces
