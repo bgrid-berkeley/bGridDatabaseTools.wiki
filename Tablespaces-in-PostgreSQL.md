@@ -3,8 +3,8 @@ A tablespace is a pointer to a directory on your machine where PostgreSQL stored
 
 ## Tablespaces on bgrid
 We will have two tablespaces in PSQL on the bgrid server
-1. 'ts_harddisk' is the tablespace pointing to a directory on the hard disk and 
-2. 'ts_ssd'      is the tablespace pointing to a directory on the SSD. 
+* 'ts_harddisk' is the tablespace pointing to a directory on the hard disk and 
+* 'ts_ssd'      is the tablespace pointing to a directory on the SSD. 
 
 Following the advice on a message board (link below) we will store all data on the spinning drive and the indexes on the SSD. If we have a table with relatively little data (to the storage space of the SSD) which get read and written to a lot, we can store it on the SSD as needed. Tables can also be moved to the SSD temporarily "as needed." 
 
