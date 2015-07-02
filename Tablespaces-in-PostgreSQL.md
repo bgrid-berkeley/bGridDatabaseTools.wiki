@@ -3,9 +3,21 @@ A tablespace is a pointer to a directory on your machine where PostgreSQL stored
 
 ## Tablespaces on bgrid
 We will have two tablespaces in PSQL on the bgrid server
-* 'ts_harddisk' is the tablespace pointing to a directory on the hard disk and 
+* 'ts_spin'     is the tablespace pointing to a directory on the spinning hard disk and 
 * 'ts_ssd'      is the tablespace pointing to a directory on the SSD. 
 
 Following the advice on a message board (link below) we will store all data on the spinning drive and the indexes on the SSD. If we have a table with relatively little data (to the storage space of the SSD) which get read and written to a lot, we can store it on the SSD as needed. Tables can also be moved to the SSD temporarily "as needed." 
 
-##
+## Creating tablespaces
+Tablespaces are created using the psql command `CREATE TABLESPACE`  commands creating tablespaces for bgrid are included below. See PostgreSQL manual for more information: http://www.postgresql.org/docs/9.2/static/manage-ag-tablespaces.html. 
+
+
+Directories were created at the command line, and ownership was changed to the Ubuntu user "postgres" 
+
+```
+CREATE TABLESPACE ts_spin OWNER postgres LOCATION '/pgdata';
+```
+
+## Moving tables and indexes between tablespaces
+Tables and indexes are stored separately.  They can be moved between tablespaces using either `ALTER TABLE' or 'ALTER INDEX'. 
+
