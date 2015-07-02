@@ -19,5 +19,9 @@ CREATE TABLESPACE ts_spin OWNER postgres LOCATION '/pgdata';
 ```
 
 ## Moving tables and indexes between tablespaces
-Tables and indexes are stored separately.  They can be moved between tablespaces using either `ALTER TABLE' or 'ALTER INDEX'. 
+Tables and indexes are stored separately.  They can be moved between tablespaces using either `ALTER TABLE' or 'ALTER INDEX'. The following commands will move all indexes to the ts_ssd table space and all tables to the ts_spin tablespace. 
 
+```
+SELECT ' ALTER TABLE '||schemaname||'.'||tablename||' SET TABLESPACE ts_spin;' from pg_tables;
+SELECT ' ALTER INDEX '||schemaname||'.'||indexname||' SET TABLESPACE ts_ssd;' FROM pg_indexes;
+```
