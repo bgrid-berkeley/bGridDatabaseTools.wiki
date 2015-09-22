@@ -14,13 +14,18 @@ adduser [username]
 ```
 
 ### Add RSA key
-``su`` into the new users home directory, add a directory called ``.ssh``, add a file called ``authorized_keys``, and add the contents of the id_rsa.pub file to the new file. I use nano to edit the authorized keys file. Simply add each key on a new line of the file. Use ``ctrl+o`` to write the file out and ``ctrl+x`` to exit.  This must be edited from the new user's account for the permissions to be correct (hence the ``su`` step).  
+* ``su`` into the new user's account (this is important so that the user "owns" their own files).  
+* ``cd'' into the users home directory.
+* create a directory called ``.ssh``, 
+* add a file called ``authorized_keys``,
+*  add the contents of the id_rsa.pub file to one line of ``authorized_keys''. 
 ```bash
 sudo su [username]
 cd ~
 mkdir .ssh
 nano .ssh/authorized_keys
 ``` 
+I use nano to edit the authorized keys file. Simply add each key on a new line of the file. Use ``ctrl+o`` to write the file out and ``ctrl+x`` to exit.  This must be edited from the new user's account for the permissions to be correct (hence the ``su`` step).  
 
 ### Allow the user ssh access
 We configure ssh such that only an explicit list of users can have remote ssh access. You can add the user to this list which is contained on line 29 of the file ``/etc/ssh/sshd_congig``
