@@ -28,7 +28,7 @@ nano .ssh/authorized_keys
 I use nano to edit the authorized keys file. Simply add each key on a new line of the file. Use ``ctrl+o`` to write the file out and ``ctrl+x`` to exit.  This must be edited from the new user's account for the permissions to be correct (hence the ``su`` step).  
 
 ### Allow the user ssh access
-We configure ssh such that only an explicit list of users can have remote ssh access. You can add the user to this list which is contained on line 29 of the file ``/etc/ssh/sshd_congig``
+We configure ssh such that only an explicit list of users can have remote ssh access. You can add the user to this list by using nano to edit the ssh configuration file. The configuration file is ``/etc/ssh/sshd_congig``, the list is on line 29.
 
 The user should now be able to ssh into the server using the command
 ```ssh [username]@bgrid.lbl.gov -p 5022```
