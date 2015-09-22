@@ -21,3 +21,16 @@ cd ~
 mkdir .ssh
 nano .ssh/authorized_keys
 ``` 
+
+## Allow the user ssh access
+We configure ssh such that only an explicit list of users can have remote ssh access. You can add the user to this list which is contained on line 29 of the file ``/etc/ssh/sshd_congig``
+
+The user should now be able to ssh into the server using the command
+```ssh [username]@bgrid.lbl.gov -p 5022```
+
+## Give the user a postgres account
+Login to postgres, create a user, and add them to appropriate groups
+```SQL
+CREATE ROLE username WITH LOGIN, PASSWORD  '[makepasswordhere]';
+GRANT bgrid to username;
+```
