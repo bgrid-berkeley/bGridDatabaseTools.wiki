@@ -8,6 +8,6 @@ User must send administrator
 
 ## Set up a user account on the server
 1. Create username
-```unix
+```bash
 adduser [username]
 ```
