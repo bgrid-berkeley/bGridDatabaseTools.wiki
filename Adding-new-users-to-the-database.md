@@ -22,7 +22,7 @@ mkdir .ssh
 nano .ssh/authorized_keys
 ``` 
 
-## Allow the user ssh access
+### Allow the user ssh access
 We configure ssh such that only an explicit list of users can have remote ssh access. You can add the user to this list which is contained on line 29 of the file ``/etc/ssh/sshd_congig``
 
 The user should now be able to ssh into the server using the command
