@@ -6,7 +6,7 @@ Welcome to the bGridDatabaseTools wiki!
 ### Using the server applications (iPython, RStudio, Posgresql)
 [Using RStudio Server](https://github.com/bgrid/bGridDatabaseTools/wiki/Using-rstudio-server-on-switch-db1)
 
-[Using iPython Notebook](https://github.com/bgrid/bGridDatabaseTools/wiki/Using-Ipython-Notebook-in-switch-db1)
+[Using iPython Notebook](https://github.com/bgrid/bGridDatabaseTools/wiki/Using-Ipython-Notebook)
 
 [Using PGAdminIII to access PostgreSQL](Using PgadminIII)
 
