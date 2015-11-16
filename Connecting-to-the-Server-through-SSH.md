@@ -4,7 +4,7 @@ To log in, type the following into your terminal (Mac or Linux):
 
 `ssh -p 5022 username@bgrid.lbl.gov`
 
-where 'username' is replaced by the actual Unix username that the server administrator gives you.  
+where 'username' is replaced by the actual Unix username that the server administrator gives you. To end the connection, type `~.` in your current terminal prompt. 
 
 The `-p 5022` after the ssh command tells the ssh program to connect to port 5022 on the bgrid server.  You'll see some other useful ssh commands, which are similarly appended onto the ssh command with a hyphen and letter. You can check out the [full documentation for ssh](http://linuxcommand.org/man_pages/ssh1.html), or see these explanations:
 
