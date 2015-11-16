@@ -8,8 +8,11 @@ User must send administrator
 * desired username
 
 ## Set up a user account on the server
+
 ### Create username
-Server will prompt you to add the actual name of the user and for other information. Include the user's email address under "other" 
+Check to make sure that the user doesn't already have an account on the server, or that the proposed username isn't taken.  List all Unix users by running `$ cat /etc/passwd`
+
+The server will prompt you to add the actual name of the user and for other information. Include the user's email address under "other" 
 ```bash
 adduser [username]
 ```
