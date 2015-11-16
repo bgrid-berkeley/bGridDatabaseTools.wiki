@@ -1,7 +1,7 @@
 Welcome to the bGridDatabaseTools wiki!
 
 ### Getting Started and Getting Connected
-
+[Connecting to the server using SSH](https://github.com/bgrid/bGridDatabaseTools/wiki/Connecting-to-the-Server-through-SSH)
 
 ### Using the server applications (iPython, RStudio, Posgresql)
 [Using RStudio Server](https://github.com/bgrid/bGridDatabaseTools/wiki/Using-rstudio-server-on-switch-db1)
