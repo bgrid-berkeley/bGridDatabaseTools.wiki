@@ -1,6 +1,3 @@
-To connect to the BGrid server, type the following into your unix terminal:
-`ssh -p 5022 username@bgrid.lbl.gov`
-
 To set up a tunnel so that PGAdminIII can connect to the bgrid server:
 `ssh -p 5022 username@bgrid.lbl.gov -L 5433:localhost:5432`
 
