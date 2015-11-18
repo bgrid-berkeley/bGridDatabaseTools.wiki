@@ -36,6 +36,7 @@ We configure ssh such that only an explicit list of users can have remote ssh ac
 
 The user should now be able to ssh into the server using the command
 ```ssh [username]@bgrid.lbl.gov -p 5022```
+If there are any issues, try restarting ssh with `sudo service ssh restart` and then trouble-shoot the user's side (make sure that the keys are named id_rsa and that they are located in the .ssh folder under their bash emulator's home folder).
 
 ## Give the user a postgres account
 Login to postgres, create a user, and add them to appropriate groups
