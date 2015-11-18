@@ -1,5 +1,9 @@
 Make sure that you have an account set up on the server- to do so, contact one of the bGrid administrators.  They will ask for your SSH key, which you can learn more about [on Github's ssh key tutorial.](https://help.github.com/articles/generating-ssh-keys/). If you do more work connecting to web servers, you'll see SSH keys again.
 
+Make sure that your ssh keys are named id_rsa and id_rsa.pub (otherwise you'll need to alter the ssh configuration to make sure it recognizes the key). 
+
+If you're using Windows, you will need to run a bash prompt through an application like Cygwin or Git Bash. It is important that the keys be located in the directory where your Bash application expects to find them- e.g. /Username/Cygwin/home/.ssh/ or similar for Cygwin. 
+
 To log in, type the following into your terminal (Mac or Linux): 
 
 `ssh -p 5022 username@bgrid.lbl.gov`
