@@ -33,11 +33,11 @@ install.packages('ggplot2')
 
 ## Install package for forecastio use
 
-To use the forecastio scraper, you will need to set your user's R settings to have dependent packages.  Run the following code
+To use the forecastio scraper, you will need to set your user's R settings to have dependent packages. **NOTE:** There has been an upgrade to the rforecastio package (which is also now moved to the `darksky` CRAN package). The below will install the last version of the rForecastio package which is compatible with the current state of the package (last release prior to RForecastio v2.0.0).  Run the following code
 
 ```r
 install.packages("devtools")
 install.packages("RPostgreSQL")
-install_github("Rforecastio","hrbrmstr")
+install_github("hrbrmstr/Rforecastio","1065fc816496b0723ab1c9fba3d7faffd794410d")
 ```
 You should now be able to connect to the server.
